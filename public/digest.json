@@ -1,104 +1,24 @@
 {
-  "generatedAt": "2026-11-02T18:05:09.341Z",
-  "intro": "Kimi Antonelli became F1's world champion at just 20 years old, and the Milwaukee Brewers finally broke through with their first-ever World Series title behind MVP William Contreras — it's been a wild week in sports. Oh, and Lamar Jackson's thumb is suddenly Baltimore's biggest problem.",
+  "generatedAt": "2026-11-09T18:36:11.751Z",
+  "intro": "Notre Dame just torched the playoff race by taking down No. 1 Miami, and the chaos is wide open from here. Meanwhile, Lando Norris owned a soaked Interlagos while Verstappen clawed his way back from 21st — buckle up, because this week had no chill.",
   "sections": [
     {
       "sport": "NFL",
       "stories": [
         {
-          "headline": "Lamar Jackson's Thumb Could Sink Baltimore's Season",
-          "body": "The Ravens' MVP quarterback is heading to surgery and IR after a thumb injury, meaning Baltimore loses him for at least four games at the worst possible time. A team built around one guy just found out what life looks like without him.",
-          "tag": "Injury Update"
-        },
-        {
-          "headline": "Bears Go All-In, Trade Two First-Rounders for Jeffery Simmons",
-          "body": "Chicago ripped a premium defensive tackle away from Tennessee at the deadline, paying two first-round picks plus more to land the All-Pro Simmons. The Bears are done being cute about rebuilding — they want in now.",
+          "headline": "Jaguars Raid Atlanta's Secondary, Land Jessie Bates for a Bargain",
+          "body": "Jacksonville picked up All-Pro safety Jessie Bates from the Falcons for a 2027 second and a 2028 fifth, filling the hole left by Eric Murray's season-ending injury. The Ravens then showed up and got torched 33–10, so the timing was impeccable.",
           "tag": "Trade"
         },
         {
-          "headline": "Washington Stomps Philly 27–10 as Eagles' Collapse Hits Six Straight Losses",
-          "body": "The Commanders handed Philadelphia its sixth consecutive defeat, dropping the Eagles to 2–6 and pushing them to the edge of NFC East irrelevance. Washington is 2–4–1 and somehow the healthier-looking franchise in this rivalry right now.",
-          "tag": "Big Win"
-        }
-      ]
-    },
-    {
-      "sport": "F1",
-      "stories": [
-        {
-          "headline": "Kimi Antonelli, Age 20, Is Your New F1 World Champion",
-          "body": "Antonelli finished third in Mexico City on Sunday to clinch the 2026 Drivers' Championship with four races still to go, becoming the youngest world champion in F1 history. The kid replaced Lewis Hamilton at Mercedes and immediately won the title — no pressure or anything.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Verstappen Wins in Mexico, Nudges Hamilton Out of Second by Two Points",
-          "body": "Max Verstappen took his third win of the season in Mexico City, with Hamilton crossing the line second for Ferrari — a result that still wasn't enough to hold off Verstappen in the standings, 261 to 259. With Antonelli already 119 points clear, those two are essentially racing each other for the runner-up trophy.",
-          "tag": "Results"
-        },
-        {
-          "headline": "Mercedes Nearly Clinched Everything in Mexico — Nearly",
-          "body": "Antonelli's title sealed one half of a potential historic double for Mercedes, but the constructors' championship slipped through their fingers for now, with Ferrari and Red Bull keeping the gap alive. São Paulo is next, and Mercedes — sitting 126 points clear — will get another shot.",
-          "tag": "Standings"
-        }
-      ]
-    },
-    {
-      "sport": "MLB",
-      "stories": [
-        {
-          "headline": "Milwaukee Finally Does It: Brewers Win First World Series, Contreras Named MVP",
-          "body": "The Milwaukee Brewers are World Series champions for the first time in franchise history, with catcher Willson Contreras taking home MVP honors. Rookie Cooper Pratt broke a 48-year-old World Series record, Sal Frelick did the Lambeau Leap, and manager Pat Murphy took a shot at the Yankees — so basically a perfect week in Wisconsin.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Skubal Sweepstakes Are On: Dodgers, Mets and Cubs All Want the Same Guy",
-          "body": "Tarik Skubal is the hottest name in the early offseason, with the Dodgers, Mets, and Cubs all circling before the December 1 lockout deadline. Three of the richest teams in baseball chasing one pitcher — this should go smoothly.",
+          "headline": "The NFL Trade Deadline Is Tomorrow and Things Are Already Chaotic",
+          "body": "Chicago sent two first-rounders to Tennessee for Jeffery Simmons, Houston grabbed Marvin Harrison Jr. from Arizona, and the clock hits 4 p.m. ET Tuesday with Jonathan Taylor, Maxx Crosby, and Khalil Mack still potentially on the move. The Colts just fired their GM and traded away two franchise cornerstones, so genuinely anything could happen.",
           "tag": "Trade Rumors"
         },
         {
-          "headline": "Options Chaos: Royals Cut Estévez, Cardinals Drop Stanek, Padres Pass on Canning and Giolito",
-          "body": "The offseason roster shuffle is already underway, with Kansas City declining Carlos Estévez's $13 million option, St. Louis cutting Ryne Stanek loose, and San Diego passing on both Griffin Canning and Lucas Giolito. The Brewers are also open to trading closer Trevor Megill, so the relief pitcher market is about to get very crowded.",
-          "tag": "Transactions"
-        }
-      ]
-    },
-    {
-      "sport": "NBA",
-      "stories": [
-        {
-          "headline": "The NBA Is Basically a MASH Unit Right Now",
-          "body": "Nine All-Stars — including Anthony Edwards (two months, knee), Chet Holmgren (8-10 weeks, patellar tendon), and Jalen Williams (fractured fibula, season TBD) — are already sidelined with multiweek injuries before November even starts. It's the worst early-season injury wave in recent memory, and your fantasy team is cooked.",
+          "headline": "Mahomes Bent His Elbow, Didn't Break It — Chiefs Exhale",
+          "body": "Patrick Mahomes sprained his elbow but came back to finish 23-of-31 for 242 yards and two touchdowns, and his MRI came back clean. Kansas City will keep an eye on the swelling, but it sounds like the kind of injury that only slows down normal people.",
           "tag": "Injury Update"
-        },
-        {
-          "headline": "Curry Is Ageless and This Warriors Rookie Just Scored 37",
-          "body": "Stephen Curry dropped 99 points across three games — including a perfect 8-for-8 night in Denver — to fuel a four-game Warriors winning streak, while rookie Yaxel Lendeborg piled on with 37 points against the Clippers, the most by a Golden State rookie since Curry himself scored 42 back in 2010. Golden State is quietly having a good time while the rest of the league is in a walking boot.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Porzingis on the Block as Warriors Eye a Trade",
-          "body": "Golden State is shopping Kristaps Porzingis, who remains out indefinitely while dealing with a private health issue that has him questioning his basketball future. Meanwhile, the broader trade market is buzzing around names like Norman Powell and Lauri Markkanen — though Markkanen already has his own problems, listed day-to-day with a wrist sprain.",
-          "tag": "Trade Rumors"
-        }
-      ]
-    },
-    {
-      "sport": "NHL",
-      "stories": [
-        {
-          "headline": "Kucherov Wants Out of Tampa and the Lightning Are Playing Dumb",
-          "body": "Nikita Kucherov has told the Lightning he won't sign an extension and wants a trade, but Tampa Bay is publicly insisting he's going nowhere. At $9.5 million with a 10-team no-trade list and UFA status looming, this standoff has all the makings of a very awkward road trip.",
-          "tag": "Drama"
-        },
-        {
-          "headline": "Dylan Larkin Has Left the Building — Literally",
-          "body": "Larkin didn't just request a trade from Detroit, he walked out and is now suspended without pay while the Red Wings wait for an offer they actually like. Montreal is being floated as a destination, which would be quite the consolation prize for a franchise that's been rebuilding since roughly the Obama administration.",
-          "tag": "Drama"
-        },
-        {
-          "headline": "Seattle Flips Shane Wright to Nashville in a Bet-on-the-Future Swap",
-          "body": "The Kraken traded 2022 fourth-overall pick Shane Wright to the Predators for 6-foot-4 winger Matthew Wood, a first-rounder from 2023 — a straight one-for-one before either player hits restricted free agency this summer. Both teams are essentially trading question marks and hoping theirs turns into an answer.",
-          "tag": "Trade"
         }
       ]
     },
@@ -106,19 +26,19 @@
       "sport": "College Sports",
       "stories": [
         {
-          "headline": "USC Embarrasses Ohio State, Sends Buckeyes Tumbling Out of the Top 10",
-          "body": "The Trojans dismantled No. 2 Ohio State 24–7, with Trent Mosley setting the tone on a 69-yard touchdown grab while the Buckeyes played without injured QB Julian Sayin. Rough week to be in Columbus.",
+          "headline": "Notre Dame Knocks Off No. 1 Miami, Blows the Playoff Race Wide Open",
+          "body": "CJ Carr threw three TD passes and Luke Talich broke up a potential tying score late as No. 6 Notre Dame beat Miami 31-24 in South Bend. The Irish came into the week ranked 11th in the first CFP poll — they won't be there much longer.",
           "tag": "Big Win"
         },
         {
-          "headline": "Florida State Fires Mike Norvell With a $50 Million Send-Off",
-          "body": "After three straight losses, the Seminoles showed Norvell the door — and handed him what's reportedly one of the largest buyouts in college football history. At least someone's winning in Tallahassee.",
-          "tag": "Drama"
+          "headline": "Oregon Buries Ohio State in Columbus, Sends the Buckeyes Into Full Crisis Mode",
+          "body": "The Ducks rolled into Ohio State and walked out with a 41-28 win, handing the Buckeyes their second straight loss and officially ending their Big Ten and playoff hopes. Oregon, once written off after losing to Illinois, is very much back in the conversation.",
+          "tag": "Standings"
         },
         {
-          "headline": "Indiana Stays Perfect at 8–0, Survives Minnesota in Overtime Thriller",
-          "body": "The Hoosiers escaped Minneapolis 23–16 in OT, courtesy of a 60-yard field goal and a game-winning play to open the extra period. Indiana is quietly becoming the most interesting undefeated team in the country.",
-          "tag": "Results"
+          "headline": "Michael Malone Lands Five-Star Recruit DeMarcus Henry in His First Big UNC Win Off the Court",
+          "body": "Top-four 2027 wing DeMarcus Henry chose North Carolina over Kentucky, Arkansas and Louisville, giving Malone his first marquee recruiting get just days into the job. The Tar Heels also beat Western Carolina 80-72 to open the season, though getting outrebounded 41-32 by a mid-major is a note Malone probably wants to bury quickly.",
+          "tag": "Recruiting"
         }
       ]
     },
@@ -126,39 +46,39 @@
       "sport": "Tennis",
       "stories": [
         {
-          "headline": "Zverev Reaches the Summit: First German World No. 1 Since Becker",
-          "body": "Alexander Zverev claimed the ATP's top ranking on Monday, bumping Jannik Sinner to No. 2 after a season that included Roland Garros and US Open titles. Germany hadn't had a men's No. 1 since Boris Becker in 1991, so no pressure or anything.",
-          "tag": "Standings"
-        },
-        {
-          "headline": "Alcaraz Steamrolls Vienna, Wawrinka Quietly Calls It a Career",
-          "body": "Carlos Alcaraz dismantled Alex de Minaur 6-1, 6-4 in just 87 minutes to win the Vienna Open and stay perfect in ATP 500 finals this season. Meanwhile in Basel, Stan Wawrinka lost to Jiri Lehecka and walked off the court for the last time, closing a career that included three Grand Slam titles.",
-          "tag": "Results"
-        },
-        {
-          "headline": "Dart Breaks Through, Vacherot Makes Monaco History",
-          "body": "Harriet Dart won her first WTA title at the Guangzhou Open, while Valentin Vacherot took the Basel ATP 500 crown to become the first Monegasque player ever to win at that level. A solid week for first-timers.",
+          "headline": "Alcaraz Is On A Tear, Wins Paris Masters For Third Straight Title",
+          "body": "Carlos Alcaraz beat Ben Shelton 7-6(5), 7-5 in the Paris Masters final, claiming his third consecutive tour title and settling the score after his US Open loss to the American. At this point, stopping Alcaraz feels like someone else's problem.",
           "tag": "Big Win"
+        },
+        {
+          "headline": "Djokovic Bounced By A Qualifier In Paris, ATP Finals Dream Over",
+          "body": "Novak Djokovic lost to qualifier Rinky Hijikata 2-6, 6-3, 6-3 in the second round, officially ending his bid to qualify for the ATP Finals. Zverev also dropped his first match as world No. 1, falling to Lorenzo Musetti — a rough week for the old guard.",
+          "tag": "Drama"
+        },
+        {
+          "headline": "Rybakina Out Of WTA Finals, Gauff Wastes No Time Making Her Move",
+          "body": "Defending champion Elena Rybakina withdrew from the WTA Finals with a viral illness, with Marta Kostyuk stepping in as her replacement. Coco Gauff immediately made her presence felt, taking down Jessica Pegula 6-4, 6-7(5), 6-2 in her opening match.",
+          "tag": "Results"
         }
       ]
     },
     {
-      "sport": "Golf",
+      "sport": "F1",
       "stories": [
         {
-          "headline": "Andrew Novak Goes Wire-to-Wire in Mexico, Wins by Five",
-          "body": "Andrew Novak claimed his first PGA Tour title at the VidantaWorld Mexico Open, closing with a 69 to finish at 25-under and beat Steven Fisk and Kristoffer Ventura by five strokes. He built a six-shot cushion through the middle rounds and never looked back — a pretty comfortable way to get your first win.",
+          "headline": "Norris Dominates Interlagos in the Rain While Verstappen Charges From 21st",
+          "body": "Lando Norris converted pole to victory at the São Paulo Grand Prix, leading 47 of 71 laps and finishing 14.6 seconds clear of Max Verstappen, who somehow clawed his way from 21st on the grid to second. Isack Hadjar rounded out the podium for Racing Bulls, which is quietly becoming the most interesting team in the paddock.",
           "tag": "Big Win"
         },
         {
-          "headline": "LIV's Exodus Continues: Oosthuizen and Poulter Both Head for the Door",
-          "body": "Louis Oosthuizen is joining Jon Rahm, Sergio Garcia, and David Puig in leaving LIV Golf for the DP World Tour, while Ian Poulter has also quit LIV and insists his playing days aren't done. At this rate, LIV's roster is going to need a serious restock.",
-          "tag": "Transfer"
+          "headline": "Mercedes Win the Constructors' Title and Now Have Nine of Them",
+          "body": "George Russell's fourth-place and Kimi Antonelli's fifth-place finish in Brazil were enough to clinch Mercedes' ninth constructors' championship and first since 2021, completing a clean sweep after Antonelli took the drivers' title in Mexico City the week prior. Nine titles, one team — not bad for a squad that spent a few years pretending to figure out the car.",
+          "tag": "Results"
         },
         {
-          "headline": "Chacarra Tops Race to Dubai After India Win, Playoff Season Underway",
-          "body": "Eugenio Chacarra won the DP World India Championship at 21-under to jump to the top of the Race to Dubai standings, ahead of Patrick Reed and Rory McIlroy with three events left. The Abu Dhabi Aldar Championship has also kicked off the tour's playoff run, with Rahm and Tyrrell Hatton making their first starts since ditching LIV Golf 2.0.",
-          "tag": "Standings"
+          "headline": "Hamilton's 400th Start Ends in Ninth After Ferrari Grid Penalty",
+          "body": "Lewis Hamilton became only the second driver in F1 history to reach 400 starts — joining Fernando Alonso — but had to do it from the back of the grid after changes to his Ferrari triggered a penalty. He salvaged ninth, which is a perfectly fine way to mark a milestone if you ignore that he started behind everyone.",
+          "tag": "Milestone"
         }
       ]
     },
@@ -166,19 +86,99 @@
       "sport": "Soccer",
       "stories": [
         {
-          "headline": "Kane Finally Gets His Flowers: England's Striker Wins the 2026 Ballon d'Or",
-          "body": "Harry Kane took home the 2026 Ballon d'Or after a ridiculous 61-goal, 51-game season for Bayern Munich — a number that sounds made up but isn't. Alexia Putellas claimed the women's award, because Barcelona apparently just has those lying around.",
-          "tag": "Award"
+          "headline": "United Survive a Rollercoaster, Steal a Point From Villa in the 96th",
+          "body": "Aston Villa went up 2–0 twice and still couldn't hold on, as Manchester United clawed back for a wild 4–4 draw capped by a 96th-minute equalizer. Nicolas Jackson did the early damage, but United's refusal to die quietly is either inspiring or deeply concerning depending on which end you support.",
+          "tag": "Drama"
         },
         {
-          "headline": "Pepi's Back and PSV Did Not Take It Easy on Willem II",
-          "body": "Ricardo Pepi returned from injury and immediately contributed a goal and an assist in PSV's 7–0 demolition of Willem II on October 31. Nothing like easing back into match fitness by being part of a scoreline that should come with an apology.",
+          "headline": "Fermín López Sends Barcelona Back to the Top of LaLiga",
+          "body": "Barcelona came from behind to beat Atlético Madrid 2–1, with Fermín López scoring both goals including a 66th-minute winner set up by Lamine Yamal. Barcelona head into the international break in first place, which is exactly where they want to be.",
+          "tag": "Standings"
+        },
+        {
+          "headline": "Sunderland Stuns Chelsea, Liverpool Cruises — Wild Weekend in the Premier League",
+          "body": "Sunderland beat Chelsea 1–0 at home while Liverpool dispatched Crystal Palace 3–1 at Selhurst Park and Brighton made it three with a clean sheet over 10-man Brentford after Igor Thiago's first-half red card. The table is going to look very different by the time everyone catches their breath.",
+          "tag": "Results"
+        }
+      ]
+    },
+    {
+      "sport": "NBA",
+      "stories": [
+        {
+          "headline": "Jokić's $360M Future Has Denver Sweating",
+          "body": "Nikola Jokić is heading into free agency next summer with a potential $360 million deal on the table, and the Nuggets' 4–3 start isn't exactly making the pitch easier. There's reportedly frustration brewing in Denver, which is a sentence nobody wanted to read.",
+          "tag": "Drama"
+        },
+        {
+          "headline": "OKC Raids Sacramento for Wing Depth",
+          "body": "The Thunder sent two second-round picks to the Kings for second-year wing Nique Clifford, adding roster depth while dealing with injuries. Low-cost, low-risk — pretty on-brand for OKC's front office.",
+          "tag": "Trade"
+        },
+        {
+          "headline": "Kon Knueppel's Brutal Rookie Year Continues",
+          "body": "Charlotte's Kon Knueppel played six minutes in his season debut before aggravating his left hamstring, and now he's out at least another four weeks. Six minutes is not the return anyone was hoping for.",
+          "tag": "Injury Update"
+        }
+      ]
+    },
+    {
+      "sport": "Golf",
+      "stories": [
+        {
+          "headline": "19-Year-Old Blades Brown Stuns the Field in Mexico to Make History",
+          "body": "Blades Brown shot a final-round 63 to erase a seven-shot deficit, then beat Ben James with a birdie on the second playoff hole at the World Wide Technology Championship — becoming the youngest PGA Tour winner in 95 years. Nineteen years old, in case that detail wasn't already doing enough damage to your self-esteem.",
           "tag": "Big Win"
         },
         {
-          "headline": "Nico Williams Isn't Going Anywhere — He Told Arsenal, Barca, and Everyone Else Thanks But No",
-          "body": "Nico Williams shut down interest from Arsenal, Barcelona, and a handful of other European clubs by signing a new long-term deal with Athletic Club through 2035. Loyalty is rare in modern football, and apparently so is the bag Athletic Club must have offered.",
+          "headline": "Rahm's Back, Baby: Jon Rahm Wins Abu Dhabi in His First Start Post-LIV",
+          "body": "Jon Rahm fired a closing 67 at Yas Links to win the Abu Dhabi Championship by at least two shots over Tyrrell Hatton, claiming his first DP World Tour title in four years in his very first event since LIV Golf's collapse. Turns out the rust wasn't much of a problem.",
+          "tag": "Big Win"
+        },
+        {
+          "headline": "Garcia Latest to Ditch LIV, Sets Sights on Ryder Cup Comeback",
+          "body": "Sergio Garcia has announced he's leaving LIV Golf and is targeting a return to the DP World Tour — and more pointedly, a spot back in the Ryder Cup. The exits are piling up fast as tour golf reasserts its gravitational pull.",
           "tag": "Transfer"
+        }
+      ]
+    },
+    {
+      "sport": "MLB",
+      "stories": [
+        {
+          "headline": "Pete Crow-Armstrong Is the NL's Best Player, Apparently Also Its Best Glove",
+          "body": "The Cubs outfielder swept the NL Players Choice Award and a Platinum Glove to cap his 2026 season, with Yordan Alvarez taking the AL honors. Chicago also claimed the NL team defensive award, so it's been a good week to be a Cubs fan — which is a weird sentence to type.",
+          "tag": "Awards"
+        },
+        {
+          "headline": "Corbin Carroll Had Elbow Surgery, But Should Be Fine for Spring",
+          "body": "The Diamondbacks outfielder went under the knife this week and is expected to be ready by spring training. Bullet dodged — mostly.",
+          "tag": "Injury Update"
+        },
+        {
+          "headline": "Seiya Suzuki Got His Qualifying Offer; Ian Happ Did Not",
+          "body": "The Cubs extended a qualifying offer to Suzuki, who is shaping up as one of the offseason's most coveted free-agent bats despite never making an All-Star team. Happ, meanwhile, hit the open market without one — make of that what you will.",
+          "tag": "Free Agency"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "stories": [
+        {
+          "headline": "Detroit's Holding the Cards: Everyone Wants Larkin and Edvinsson",
+          "body": "The Red Wings have turned themselves into the hottest shop in the trade market, with Boston and Montreal both circling Dylan Larkin and Simon Edvinsson. Detroit isn't budging cheap, and frankly, why would they?",
+          "tag": "Trade Rumors"
+        },
+        {
+          "headline": "Chicago Got Torched 9–2 and Now They're Blowing Up the Roster",
+          "body": "The Blackhawks are dangling Teuvo Teräväinen, Jordan Greenway, and a stack of first- and second-round picks to find some offensive help fast. Nothing says 'we have a problem' like offering your future the week after a nine-goal beatdown.",
+          "tag": "Trade Rumors"
+        },
+        {
+          "headline": "Patrick Kane Is Struggling, Alex Tuch Is Thriving — Early Returns Are Brutal",
+          "body": "Washington's Alex Tuch has 10 goals in 14 games and looks worth every penny of his $10.5 million deal, while Toronto's $21 million goaltender Patrick Kane is off to a rough start in net. It's early, but the gap between those two investments is already pretty hard to ignore.",
+          "tag": "Drama"
         }
       ]
     }
