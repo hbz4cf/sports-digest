@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-11-16T18:12:56.270Z",
-  "intro": "Kirk Cousins is back in purple and gold because the NFL refuses to let storylines die, and meanwhile Christian Pulisic and company absolutely demolished Haiti 6–0 to hand Pochettino the biggest win of his U.S. tenure. Mirra Andreeva also crashed the year-end tennis party and walked out with the trophy like she owned the place.",
+  "generatedAt": "2026-11-23T20:01:13.853Z",
+  "intro": "Drake Maye's season is in serious jeopardy after suffering a fibula fracture, putting the Patriots' QB situation in full crisis mode. Meanwhile, Stojaković torched Duke for 46 points on their own court and sent Illinois home from Durham with a win that nobody saw coming.",
   "sections": [
     {
       "sport": "NFL",
       "stories": [
         {
-          "headline": "Kirk Cousins Is a Viking Again, Because of Course He Is",
-          "body": "Minnesota traded for the quarterback it famously lost to Atlanta years ago, reuniting with Cousins to salvage a 6–2 season that was apparently going sideways without him. Las Vegas, meanwhile, hands the keys to Mendoza and enters its next era of organized chaos.",
-          "tag": "Trade"
-        },
-        {
-          "headline": "Jacksonville Went Full Superteam Mode at the Deadline",
-          "body": "The Jaguars added three defensive starters in one day — safety Jessie Bates III, DT Jordan Davis, and DT Davon Godchaux — in the most aggressive single-deadline haul of any team this season. Someone in Jacksonville is not interested in a rebuilding year.",
-          "tag": "Trade"
-        },
-        {
-          "headline": "Ravens Lost Lamar and His Backup, So They Called Jacoby Brissett",
-          "body": "Baltimore acquired QB Jacoby Brissett from Arizona after both Lamar Jackson and backup Tyler Huntley went down to injury, with Huntley reportedly done for the season due to a toe injury. The Ravens are officially in survival mode.",
+          "headline": "Drake Maye's Season Hanging by a Thread After Fibula Fracture",
+          "body": "Patriots QB Drake Maye fractured his right fibula and could miss the rest of the 2026 season, though surgery isn't required. New England's year just got a lot longer.",
           "tag": "Injury Update"
+        },
+        {
+          "headline": "Chiefs Plug Receiver Gap, Vikings Reunite with Cousins in Busy Trade Week",
+          "body": "Kansas City grabbed Josh Downs from Indianapolis for two picks, while Minnesota pulled off arguably the week's strangest move by trading for Kirk Cousins from Las Vegas to fix their offense. The NFL trade deadline giveth and occasionally raiseth eyebrows.",
+          "tag": "Trade"
+        },
+        {
+          "headline": "Riley Moss Cashes In: Broncos Lock Up Corner with $67M Deal",
+          "body": "Denver cornerback Riley Moss signed a four-year, $67 million extension keeping him in orange and blue through 2030. At least somebody in the AFC West is having a good week.",
+          "tag": "Signing"
         }
       ]
     },
     {
-      "sport": "Soccer",
+      "sport": "College Sports",
       "stories": [
         {
-          "headline": "Pulisic & Co. Torch Haiti 6–0 in Pochettino's Biggest U.S. Win Ever",
-          "body": "Christian Pulisic scored twice and Balogun, McKennie, Hall, and Trusty all got on the scoresheet as the U.S. dismantled Haiti in the Nations League quarterfinal. Convenient timing for Pochettino, who is reportedly heading to Manchester United next week — nothing like going out on a six-goal statement.",
+          "headline": "Stojaković Drops 46 on Duke's Home Court and Sends Illinois Out of Durham With a Statement Win",
+          "body": "No. 10 Illinois dismantled No. 5 Duke 99–78 in Durham, with Andrej Stojaković posting 46 points — the most ever scored by an opponent in Cameron Indoor Stadium — and snapping Duke's 35-game home winning streak. Turns out all it took to end that streak was someone who hadn't gotten the memo that you're not supposed to do that.",
           "tag": "Big Win"
         },
         {
-          "headline": "Pochettino's Already Raiding His Old Roster: Balogun, McKennie, Freeman All Linked to Man United",
-          "body": "Hours after coaching the U.S. to a 6–0 rout, Pochettino is reportedly set to take the Manchester United job — and he's already eyeing Folarin Balogun, Weston McKennie, and Alex Freeman for the rebuild. At this point the U.S. Men's National Team is basically a Manchester United feeder club.",
-          "tag": "Transfer"
+          "headline": "Nebraska Stuns Ohio State and Blows Up the Big Ten Playoff Race",
+          "body": "Nebraska knocked off Ohio State in one of Week 12's defining results, throwing the Big Ten's College Football Playoff picture into full chaos with one regular-season week left. Michigan also beat No. 4 UCLA and Washington took down No. 8 Indiana, so apparently everyone decided to handle business at once.",
+          "tag": "Results"
         },
         {
-          "headline": "England Edges Spain 3–2 to Top Their Nations League Group",
-          "body": "England held on for a 3–2 win over Spain to finish first in their group, a result that will feel sweeter given Spain's recent dominance over them. The details on who scored are fuzzy, but the three points are very much real.",
-          "tag": "Results"
+          "headline": "LSU Adds RJ Luis Jr., Then Its Own President Says He Can't Play",
+          "body": "LSU went through the trouble of landing former NBA player RJ Luis Jr. after a lengthy eligibility saga, only for the university's president to step in and instruct the coach not to play him. It's a bold strategy to recruit a player and then immediately ground him.",
+          "tag": "Drama"
         }
       ]
     },
@@ -46,18 +46,18 @@
       "sport": "F1",
       "stories": [
         {
-          "headline": "Norris Wins a Soggy São Paulo, But Mercedes Is the Real Story",
-          "body": "Lando Norris took his third win of 2026 in a rain-soaked Brazilian GP, with Max Verstappen charging from 21st to second and Racing Bulls rookie Isack Hadjar rounding out the podium. Fourth and fifth for Russell and Antonelli was all Mercedes needed to clinch its ninth constructors' title — job done with three races to spare.",
-          "tag": "Results"
-        },
-        {
-          "headline": "Antonelli, 2026 World Champion. Mercedes, 2026 Everything.",
-          "body": "With the constructors' title now secured, Mercedes has completed the double — Kimi Antonelli already wrapped up the drivers' crown in Mexico City, becoming Italy's first champion in 73 years and the youngest in F1 history. The team now sits level with Williams for third on the all-time constructors' list, behind only Ferrari and McLaren.",
+          "headline": "Verstappen Owns Las Vegas Again, Beats Norris by Half a Second in 35-Lead Chaos",
+          "body": "Max Verstappen took his third straight Las Vegas Grand Prix win Sunday, holding off Lando Norris by 0.639 seconds while Oscar Piastri somehow climbed from 17th to third. The race featured 35 lead changes, which sounds exhausting, and yet Verstappen still ended up on top.",
           "tag": "Big Win"
         },
         {
-          "headline": "17 Points Cover Three Drivers Fighting for Second. Yes, Second.",
-          "body": "Verstappen, Russell, and Hamilton are separated by just 17 points with Las Vegas, Qatar, and Abu Dhabi still to run — which means the most competitive battle left in the 2026 championship is entirely for the runner-up spot. Toto Wolff is already floating the idea of team orders to help Russell, which should make the Mercedes garage feel perfectly relaxed.",
+          "headline": "Leclerc Torpedoes His Own Teammate and Ferrari's Weekend in One Move",
+          "body": "Charles Leclerc and Lewis Hamilton tangled on track, earning Leclerc a 10-second penalty and a 10th-place finish while Hamilton salvaged seventh and publicly noted that Leclerc's headspace cost Ferrari serious points. Team principal Frédéric Vasseur called it unacceptable, which is a polite way of saying the internal meeting is going to be very uncomfortable.",
+          "tag": "Drama"
+        },
+        {
+          "headline": "Antonelli Is F1's Youngest World Champion and He Didn't Even Need to Win Sunday",
+          "body": "Kimi Antonelli wrapped up the 2026 drivers' championship before the Las Vegas race even started, then finished fourth on the day after leading early and fading back — the kind of Sunday you can afford when you're already 98 points clear of second place. The 19-year-old Mercedes driver also set the fastest qualifying time before a penalty dropped him five spots, because apparently winning the title wasn't enough of a storyline.",
           "tag": "Standings"
         }
       ]
@@ -66,59 +66,39 @@
       "sport": "Tennis",
       "stories": [
         {
-          "headline": "Andreeva Crashes the Year-End Party and Leaves With the Trophy",
-          "body": "Mirra Andreeva won the WTA Finals in her first-ever appearance at the event, beating Elina Svitolina in the final after dispatching Jessica Pegula 6–3, 6–4 in the semis. The title vaulted her to a career-high No. 2 in the rankings, pushing Sabalenka to No. 3 — the first time since March 2022 that neither Sabalenka nor Świątek held a top-two spot.",
+          "headline": "Alcaraz Crashes Zverev's Party, Joins the Rarest Club in Tennis",
+          "body": "Carlos Alcaraz dismantled world No. 1 Alexander Zverev 6-2, 7-6(7) in the ATP Finals final on Sunday, becoming just the fourth man ever to win a career Grand Slam and the season-ending championships. Zverev still clinches the year-end No. 1 ranking, so both guys leave Turin with hardware — just not the same kind.",
           "tag": "Big Win"
         },
         {
-          "headline": "Hijikata Stuns Djokovic in Paris, Australia Has a New Name to Know",
-          "body": "Rinky Hijikata knocked out Novak Djokovic en route to his first ATP Masters 1000 quarterfinal in Paris, lifting him to a career-high No. 59 in the rankings. Fellow Australian Adam Dellavedova also made noise this week, climbing to No. 224 after winning 100-plus matches this season — he was outside the top 500 as recently as March.",
+          "headline": "Mirra Andreeva Runs the Table in Riyadh, Climbs to No. 2 in the World",
+          "body": "Eighteen-year-old Mirra Andreeva won the WTA Finals, beating Elina Svitolina 7-5, 6-3 in the final after going on an 11-consecutive-game tear through Aryna Sabalenka in the semis. She ends the season at No. 2 behind Elena Rybakina, which is a sentence that would have sounded absurd twelve months ago.",
+          "tag": "Big Win"
+        },
+        {
+          "headline": "DeFalco Saves Two Match Points, Wins First Title, Jumps 174 Ranking Spots",
+          "body": "Jenna DeFalco refused to go quietly in Funchal, saving two championship points before beating Arantxa Rus 3-6, 7-6(6), 7-5 to claim her first W50 title. The 174-place ranking jump is the kind of week that changes a tennis career.",
           "tag": "Results"
-        },
-        {
-          "headline": "Andreescu Is Back and She's Not Messing Around",
-          "body": "Bianca Andreescu claimed the WTA 125 title in Sopó, Colombia, beating Elizabeth Mandlik 6–3, 6–3 for her third title in her last four tournaments. She's now ranked No. 77, her best position since October 2023.",
-          "tag": "Big Win"
         }
       ]
     },
     {
-      "sport": "NBA",
+      "sport": "Soccer",
       "stories": [
         {
-          "headline": "Ant-Man Goes Down: Edwards Out Two Months With Knee Surgery",
-          "body": "Anthony Edwards is headed for arthroscopic surgery on his right knee and will miss up to two months, a brutal early-season blow for Minnesota. The Timberwolves were already trying to figure things out — now they're doing it without their best player.",
-          "tag": "Injury Update"
+          "headline": "Kansas City Current Are NWSL Champions, and Vanessa DiBernardo Scored Directly From a Corner to Prove It",
+          "body": "Kansas City beat Washington Spirit 2–1 to claim their first NWSL Championship, with DiBernardo's 54th-minute corner-kick goal earning her MVP honors and Debinha sealing it in stoppage time. Trinity Rodman scored for Washington, also in stoppage time, which is the kind of detail that makes winning by one feel even better.",
+          "tag": "Big Win"
         },
         {
-          "headline": "Dejounte Murray Wants Out of New Orleans",
-          "body": "Murray's agent Rich Paul is working toward a trade resolution as the Pelicans have dropped six straight and their defense has been a disaster. Hard to blame him for wanting off this ship.",
-          "tag": "Trade Rumors"
-        },
-        {
-          "headline": "Porziņģis Drama in Golden State Gets Weirder",
-          "body": "The Warriors are shopping Kristaps Porziņģis while he sits out indefinitely with a private health issue — and Golden State has reportedly stopped paying his $20 million salary. Whatever is going on behind the scenes, it's messy.",
+          "headline": "Pochettino's Manchester United Debut Was a 4–0 Loss to Liverpool. Great Start.",
+          "body": "Liverpool dismantled Manchester United 4–0 in what is being called a disastrous managerial debut for new United boss Mauricio Pochettino. There's no great way to start a new job, but this is a particularly bad one.",
           "tag": "Drama"
-        }
-      ]
-    },
-    {
-      "sport": "College Sports",
-      "stories": [
-        {
-          "headline": "24 Teams, $1.7 Billion: The CFP Just Got a Whole Lot Bigger",
-          "body": "The CFP and ESPN locked in a five-year, $1.7 billion deal to expand the playoff field to 24 teams, with ESPN holding exclusive rights through 2031. More teams, more money, more chaos — sounds about right.",
-          "tag": "Big News"
         },
         {
-          "headline": "Michigan State Out-Toughs Duke in Early Season Statement Win",
-          "body": "Michigan State beat Duke 79–73 in a marquee early-season matchup, with the Spartans simply grinding the Blue Devils down when it mattered most. File this one away when seeding conversations start in March.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Georgia Flips Five-Star Tackle Matthews Away From Texas A&M",
-          "body": "Five-star offensive tackle Matthews ditched his Texas A&M commitment and flipped to Georgia, handing the Bulldogs one of the week's biggest recruiting wins. Texas A&M fans have seen this movie before and they still hate the ending.",
-          "tag": "Recruiting"
+          "headline": "Pulisic Scores, Milan Wins 5–1, Everything Is Fine in Serie A",
+          "body": "AC Milan hammered Frosinone 5–1 in Serie A, with Christian Pulisic adding to the rout via a solo run and finish. Juventus also rolled Venezia 4–0 on the week, so Italy's top flight is not lacking for lopsided scorelines right now.",
+          "tag": "Results"
         }
       ]
     },
@@ -126,39 +106,39 @@
       "sport": "NHL",
       "stories": [
         {
-          "headline": "Detroit's Edvinsson Standoff Has a Hard Deadline — and It's Coming Fast",
-          "body": "Simon Edvinsson must sign with the Red Wings by December 1 or his season is over before it starts, and Detroit is still turning down offers despite interest from San Jose and others. The Red Wings are holding firm on a high asking price, which is a bold stance for a team that can't afford to lose him for nothing.",
+          "headline": "Montreal Lands Dylan Larkin in a Trade That Cost Basically Everything",
+          "body": "The Canadiens pulled off the week's biggest deal, acquiring Detroit captain Dylan Larkin along with two picks in exchange for Kirby Dach, Samuel Montembeault, prospect Michael Hage, and a haul of four draft picks including two first-rounders. Montreal got their guy — Detroit got a small country.",
+          "tag": "Trade"
+        },
+        {
+          "headline": "Rakell to Chicago? Hard Pass — He Had the Blackhawks on His No-Go List",
+          "body": "A done deal between Chicago and Pittsburgh fell apart when Rickard Rakell invoked his limited no-trade clause, with the Blackhawks specifically on his list of restricted destinations. Tough week for a franchise already waiting on Connor Bedard to get healthy from shoulder surgery.",
           "tag": "Drama"
         },
         {
-          "headline": "Minnesota Says Quinn Hughes Isn't Going Anywhere — For Now",
-          "body": "Wild GM Bill Guerin confirmed Minnesota could hold onto Hughes past the March 1 trade deadline even without a new contract signed, calling current negotiations 'quiet.' Keeping a star defenseman in contract limbo through a playoff push is either a power move or a slow-motion disaster — TBD.",
-          "tag": "Trade Rumors"
-        },
-        {
-          "headline": "Pittsburgh Starts the Goodbye Tour Early as Dubas Talks to Veterans",
-          "body": "Penguins president Kyle Dubas has reportedly started having conversations with veteran players about potential moves ahead of the trade deadline. It's the kind of chat nobody wants to get called into.",
-          "tag": "Trade Rumors"
+          "headline": "Rangers Pick Up Max Sasson for Basically Nothing",
+          "body": "New York acquired 24-year-old center Max Sasson from Vancouver for a 2029 fourth-round pick — a low-risk flier on a player who's barely played this season and hits restricted free agency in July. Cheap bet, low stakes, could be nothing.",
+          "tag": "Trade"
         }
       ]
     },
     {
-      "sport": "Golf",
+      "sport": "NBA",
       "stories": [
         {
-          "headline": "Crowe Hangs On By One at Rain-Soaked Austin Championship",
-          "body": "Trace Crowe takes a one-shot lead into Monday's suspended final round at the inaugural Austin Championship, sitting at 14-under after a bunker hole-out on 17 kept the wolves at bay. Chad Ramey, Sami Valimäki, and Erik van Rooyen are all one back, with 13 players within three shots — so basically everyone still has a pulse.",
-          "tag": "Drama"
+          "headline": "Wembanyama and the Spurs Are on a 12-Game Tear and Nobody's Stopping Them",
+          "body": "San Antonio extended their winning streak to 12 games after beating Utah on Nov. 16, cementing Wembanyama and the Spurs as the early title conversation's loudest name. At this rate, the rest of the league is just auditioning to lose to them in June.",
+          "tag": "Standings"
         },
         {
-          "headline": "Rory McIlroy Ties Race to Dubai Record With Eight Titles — and Dedicates It to His Dad",
-          "body": "Rory McIlroy clinched his eighth Race to Dubai crown at the World Tour Championship, tying the all-time record in a season that already included his second Masters title. He dedicated the win to his ailing father, which makes it considerably harder to be cynical about anything here.",
+          "headline": "Curry's Oblique, Ant's Knee, Harper's Hip — the NBA Injury Report Is Out of Control",
+          "body": "Stephen Curry (oblique tear, 2+ weeks), Anthony Edwards (knee surgery, no timeline), and Spurs rookie Dylan Harper (hip strain, up to 3 weeks) are all sidelined, and that's before you get to Mobley, McCollum, and Chicago's Caleb Wilson, who just had hand surgery. It's November and the league already looks like a MASH unit.",
+          "tag": "Injury Update"
+        },
+        {
+          "headline": "Cade Cunningham Dropped 52 on Washington in Double OT Because Why Not",
+          "body": "Detroit's Cade Cunningham poured in a career-high 52 points to lift the Pistons past Washington 144–140 in double overtime. It's the kind of performance that makes you wonder when the rest of the league is going to start taking Cunningham seriously.",
           "tag": "Big Win"
-        },
-        {
-          "headline": "Patrick Reed Is Coming Back to the PGA Tour",
-          "body": "Patrick Reed earned full PGA Tour status for 2027 after finishing second among non-members, and will return as a full-time card holder starting in January. Whether the Tour's locker rooms are thrilled about that is a separate conversation.",
-          "tag": "Results"
         }
       ]
     },
@@ -166,19 +146,39 @@
       "sport": "MLB",
       "stories": [
         {
-          "headline": "Everyone Wants Tarik Skubal, And He Knows It",
-          "body": "The Mets, Dodgers, Padres, Blue Jays, and two mystery clubs are all chasing free-agent ace Tarik Skubal this offseason. Six teams deep and counting — his agent is having a very good November.",
-          "tag": "Trade Rumors"
+          "headline": "Mets Open the Vault: Skubal Gets $450 Million and a New York Zip Code",
+          "body": "The Mets signed Tarik Skubal to a record-setting nine-year, $450 million deal, dropping the biggest pitching contract in MLB history. He joins a rotation that already includes Nolan McLean and Christian Scott, so apparently the Mets decided subtlety is overrated.",
+          "tag": "Signing"
         },
         {
-          "headline": "Reigning Champs Already Tweaking the Formula",
-          "body": "The World Series champion Brewers wasted no time, shipping prospects Blake Holub and Gavin Perry to San Francisco to land reliever Ryan Walker. Nothing says 'we're running it back' like upgrading your bullpen before Thanksgiving.",
+          "headline": "NLCS MVP Jake Bauers Cashes In With Boston on Four-Year Deal",
+          "body": "The Red Sox signed Jake Bauers to a four-year, $58 million contract after he posted a 140 OPS+, 26 home runs, and an .874 OPS across 144 games while winning NLCS MVP honors. Turns out a great postseason run is worth roughly $14.5 million a year.",
+          "tag": "Signing"
+        },
+        {
+          "headline": "Dodgers Land Royce Lewis From Minnesota, Bobby Miller Heads the Other Way",
+          "body": "Los Angeles acquired the former No. 1 overall pick from the Twins in exchange for right-hander Bobby Miller and minor-league catcher Francisco Espinoza. The big asterisk: keeping Lewis healthy enough to play every day has historically been the hard part.",
           "tag": "Trade"
+        }
+      ]
+    },
+    {
+      "sport": "Golf",
+      "stories": [
+        {
+          "headline": "Tiger's Back: Woods Tees It Up at Hero World Challenge for First Time in Two-Plus Years",
+          "body": "Tiger Woods has committed to the Hero World Challenge in the Bahamas, ending a competitive absence of more than two years. No word yet on whether the golf world is ready for it, but it's happening.",
+          "tag": "Big News"
         },
         {
-          "headline": "Jazz Chisholm Is the Hottest Infielder on the Market",
-          "body": "Representatives for Yankees infielder Jazz Chisholm Jr. have already held talks with 11 teams, making him the offseason's most sought-after position player so far. That's a lot of phone calls for a guy the Yankees might still want to keep.",
-          "tag": "Trade Rumors"
+          "headline": "Thorbjornsen and Højgaard Share the Lead as RSM Classic Spills Into Monday",
+          "body": "Rain washed out Saturday's third round at Sea Island, so Michael Thorbjornsen and Rasmus Højgaard head into Monday's finale tied at 13-under, with Brooks Koepka lurking five back after a triple bogey did him no favors. Jackson Koivun is three shots off the pace and very much alive.",
+          "tag": "Results"
+        },
+        {
+          "headline": "Jeeno Thitikul Makes It Three Straight CME Group Tour Championships",
+          "body": "Jeeno Thitikul closed with a 65 at Tiburón to win the CME Group Tour Championship for the third consecutive year, finishing two ahead of Aki Iwai and four clear of Nelly Korda. Three in a row is the kind of thing that stops being a coincidence.",
+          "tag": "Big Win"
         }
       ]
     }
