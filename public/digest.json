@@ -1,63 +1,23 @@
 {
-  "generatedAt": "2026-11-23T20:01:13.853Z",
-  "intro": "Drake Maye's season is in serious jeopardy after suffering a fibula fracture, putting the Patriots' QB situation in full crisis mode. Meanwhile, Stojaković torched Duke for 46 points on their own court and sent Illinois home from Durham with a win that nobody saw coming.",
+  "generatedAt": "2026-11-30T21:02:19.359Z",
+  "intro": "Antonelli locked up the championship in style with a dominant Qatar win, and Ohio State just walked into Ann Arbor and hung a 45–0 shutout on Michigan. Meanwhile, the 49ers are in full meltdown mode — CMC's out, Purdy's hobbling, and Aiyuk is gone.",
   "sections": [
-    {
-      "sport": "NFL",
-      "stories": [
-        {
-          "headline": "Drake Maye's Season Hanging by a Thread After Fibula Fracture",
-          "body": "Patriots QB Drake Maye fractured his right fibula and could miss the rest of the 2026 season, though surgery isn't required. New England's year just got a lot longer.",
-          "tag": "Injury Update"
-        },
-        {
-          "headline": "Chiefs Plug Receiver Gap, Vikings Reunite with Cousins in Busy Trade Week",
-          "body": "Kansas City grabbed Josh Downs from Indianapolis for two picks, while Minnesota pulled off arguably the week's strangest move by trading for Kirk Cousins from Las Vegas to fix their offense. The NFL trade deadline giveth and occasionally raiseth eyebrows.",
-          "tag": "Trade"
-        },
-        {
-          "headline": "Riley Moss Cashes In: Broncos Lock Up Corner with $67M Deal",
-          "body": "Denver cornerback Riley Moss signed a four-year, $67 million extension keeping him in orange and blue through 2030. At least somebody in the AFC West is having a good week.",
-          "tag": "Signing"
-        }
-      ]
-    },
-    {
-      "sport": "College Sports",
-      "stories": [
-        {
-          "headline": "Stojaković Drops 46 on Duke's Home Court and Sends Illinois Out of Durham With a Statement Win",
-          "body": "No. 10 Illinois dismantled No. 5 Duke 99–78 in Durham, with Andrej Stojaković posting 46 points — the most ever scored by an opponent in Cameron Indoor Stadium — and snapping Duke's 35-game home winning streak. Turns out all it took to end that streak was someone who hadn't gotten the memo that you're not supposed to do that.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Nebraska Stuns Ohio State and Blows Up the Big Ten Playoff Race",
-          "body": "Nebraska knocked off Ohio State in one of Week 12's defining results, throwing the Big Ten's College Football Playoff picture into full chaos with one regular-season week left. Michigan also beat No. 4 UCLA and Washington took down No. 8 Indiana, so apparently everyone decided to handle business at once.",
-          "tag": "Results"
-        },
-        {
-          "headline": "LSU Adds RJ Luis Jr., Then Its Own President Says He Can't Play",
-          "body": "LSU went through the trouble of landing former NBA player RJ Luis Jr. after a lengthy eligibility saga, only for the university's president to step in and instruct the coach not to play him. It's a bold strategy to recruit a player and then immediately ground him.",
-          "tag": "Drama"
-        }
-      ]
-    },
     {
       "sport": "F1",
       "stories": [
         {
-          "headline": "Verstappen Owns Las Vegas Again, Beats Norris by Half a Second in 35-Lead Chaos",
-          "body": "Max Verstappen took his third straight Las Vegas Grand Prix win Sunday, holding off Lando Norris by 0.639 seconds while Oscar Piastri somehow climbed from 17th to third. The race featured 35 lead changes, which sounds exhausting, and yet Verstappen still ended up on top.",
+          "headline": "Antonelli Caps Championship Season With Dominant Qatar Win",
+          "body": "Kimi Antonelli won the Qatar Grand Prix on Sunday to close out his title-winning 2026 season in style, crossing the line 31 seconds clear of teammate George Russell — who spent the race hampered by a piece of polystyrene lodged under his car. Formula 1's youngest world champion, ladies and gentlemen.",
           "tag": "Big Win"
         },
         {
-          "headline": "Leclerc Torpedoes His Own Teammate and Ferrari's Weekend in One Move",
-          "body": "Charles Leclerc and Lewis Hamilton tangled on track, earning Leclerc a 10-second penalty and a 10th-place finish while Hamilton salvaged seventh and publicly noted that Leclerc's headspace cost Ferrari serious points. Team principal Frédéric Vasseur called it unacceptable, which is a polite way of saying the internal meeting is going to be very uncomfortable.",
+          "headline": "Hamilton Blasts Ferrari: 'We're 40 BHP Down and I'm Done With This Season'",
+          "body": "Lewis Hamilton publicly ripped into Ferrari's power deficit, claiming the team is as much as 40 bhp short, while also calling the end of the 2026 campaign 'killer' and saying he can't wait for it to be over — all while he and Leclerc are still visibly at odds inside the garage. Frederic Vasseur is reportedly rethinking the 2027 approach, which at this point sounds less like a plan and more like damage control.",
           "tag": "Drama"
         },
         {
-          "headline": "Antonelli Is F1's Youngest World Champion and He Didn't Even Need to Win Sunday",
-          "body": "Kimi Antonelli wrapped up the 2026 drivers' championship before the Las Vegas race even started, then finished fourth on the day after leading early and fading back — the kind of Sunday you can afford when you're already 98 points clear of second place. The 19-year-old Mercedes driver also set the fastest qualifying time before a penalty dropped him five spots, because apparently winning the title wasn't enough of a storyline.",
+          "headline": "Verstappen Locks Up P2 in the Championship With Fourth in Qatar",
+          "body": "Max Verstappen finished fourth in Qatar, enough to officially confirm him as the 2026 drivers' championship runner-up behind Antonelli. He came into the weekend on the back of a Las Vegas win — his third there in four years — so at least he had that going for him.",
           "tag": "Standings"
         }
       ]
@@ -66,59 +26,59 @@
       "sport": "Tennis",
       "stories": [
         {
-          "headline": "Alcaraz Crashes Zverev's Party, Joins the Rarest Club in Tennis",
-          "body": "Carlos Alcaraz dismantled world No. 1 Alexander Zverev 6-2, 7-6(7) in the ATP Finals final on Sunday, becoming just the fourth man ever to win a career Grand Slam and the season-ending championships. Zverev still clinches the year-end No. 1 ranking, so both guys leave Turin with hardware — just not the same kind.",
+          "headline": "Alcaraz Crashes the ATP Finals Party, Joins the Rarest Club in Tennis",
+          "body": "Carlos Alcaraz dismantled Alexander Zverev 6-2, 7-6(7) in Turin to claim his first ATP Finals title, becoming just the fourth man ever to hold both a career Grand Slam and an ATP Finals crown. He also needed a medical timeout and a strapped-up left thigh to get through Medvedev in the semis, so apparently he does his best work while falling apart.",
           "tag": "Big Win"
         },
         {
-          "headline": "Mirra Andreeva Runs the Table in Riyadh, Climbs to No. 2 in the World",
-          "body": "Eighteen-year-old Mirra Andreeva won the WTA Finals, beating Elina Svitolina 7-5, 6-3 in the final after going on an 11-consecutive-game tear through Aryna Sabalenka in the semis. She ends the season at No. 2 behind Elena Rybakina, which is a sentence that would have sounded absurd twelve months ago.",
-          "tag": "Big Win"
+          "headline": "Zverev Ends 2026 at No. 1 — The Trophy Went to the Other Guy Though",
+          "body": "Alexander Zverev locked up the year-end world No. 1 ranking before the final even started, making him the top man on the planet regardless of the 6-2, 7-6(7) loss to Alcaraz that followed. Sinner, meanwhile, confirmed a coaching change after ceding the top spot — so the offseason drama is already well underway.",
+          "tag": "Standings"
         },
         {
-          "headline": "DeFalco Saves Two Match Points, Wins First Title, Jumps 174 Ranking Spots",
-          "body": "Jenna DeFalco refused to go quietly in Funchal, saving two championship points before beating Arantxa Rus 3-6, 7-6(6), 7-5 to claim her first W50 title. The 174-place ranking jump is the kind of week that changes a tennis career.",
-          "tag": "Results"
+          "headline": "Stan Wawrinka Hangs It Up at Home in Basel",
+          "body": "Former world No. 3 Stan Wawrinka announced his retirement after bowing out at his home event in Basel, closing the book on a career that included three Grand Slam titles and one of the greatest backhands the sport has ever seen. He went out the right way — at home, on his terms.",
+          "tag": "Drama"
         }
       ]
     },
     {
-      "sport": "Soccer",
+      "sport": "College Sports",
       "stories": [
         {
-          "headline": "Kansas City Current Are NWSL Champions, and Vanessa DiBernardo Scored Directly From a Corner to Prove It",
-          "body": "Kansas City beat Washington Spirit 2–1 to claim their first NWSL Championship, with DiBernardo's 54th-minute corner-kick goal earning her MVP honors and Debinha sealing it in stoppage time. Trinity Rodman scored for Washington, also in stoppage time, which is the kind of detail that makes winning by one feel even better.",
-          "tag": "Big Win"
-        },
-        {
-          "headline": "Pochettino's Manchester United Debut Was a 4–0 Loss to Liverpool. Great Start.",
-          "body": "Liverpool dismantled Manchester United 4–0 in what is being called a disastrous managerial debut for new United boss Mauricio Pochettino. There's no great way to start a new job, but this is a particularly bad one.",
+          "headline": "Ohio State Hangs a 45–0 Beatdown on Michigan in Ann Arbor's Worst Nightmare",
+          "body": "The Wolverines got absolutely dismantled by Ohio State 45–0 in one of the most lopsided editions of The Game in recent memory. A former top-100 recruit hit the transfer portal within 24 hours, because nothing says 'I'm out' like watching your team get shut out by your biggest rival.",
           "tag": "Drama"
         },
         {
-          "headline": "Pulisic Scores, Milan Wins 5–1, Everything Is Fine in Serie A",
-          "body": "AC Milan hammered Frosinone 5–1 in Serie A, with Christian Pulisic adding to the rout via a solo run and finish. Juventus also rolled Venezia 4–0 on the week, so Italy's top flight is not lacking for lopsided scorelines right now.",
-          "tag": "Results"
+          "headline": "Houston Rockets to No. 1 in Biggest Single-Week AP Poll Climb Ever",
+          "body": "The Cougars jumped from No. 8 all the way to No. 1, tying the record for the largest single-week rise to the top spot in AP poll history. Kentucky losing to Wichita State in overtime on an illegal inbounds play the same week made the chaos feel complete.",
+          "tag": "Big Win"
+        },
+        {
+          "headline": "Miami Steals the No. 1 Recruit Right Out of Ohio State's Hands",
+          "body": "The Hurricanes flipped five-star edge rusher DJ Jacobs from Ohio State before Signing Day, then added five-star edge rusher Jaiden Bryant for good measure. Miami's defense is going to be very good, very soon, and Ohio State is having a rough week on multiple fronts.",
+          "tag": "Recruiting"
         }
       ]
     },
     {
-      "sport": "NHL",
+      "sport": "NFL",
       "stories": [
         {
-          "headline": "Montreal Lands Dylan Larkin in a Trade That Cost Basically Everything",
-          "body": "The Canadiens pulled off the week's biggest deal, acquiring Detroit captain Dylan Larkin along with two picks in exchange for Kirby Dach, Samuel Montembeault, prospect Michael Hage, and a haul of four draft picks including two first-rounders. Montreal got their guy — Detroit got a small country.",
-          "tag": "Trade"
+          "headline": "The 49ers Are Falling Apart: CMC Out, Purdy Hobbling, Aiyuk Gone",
+          "body": "Christian McCaffrey is headed to IR with a right knee injury and is done for the regular season, Brock Purdy is nursing an ankle, and Brandon Aiyuk has landed on Washington's practice squad after clearing waivers. San Francisco is officially in survival mode.",
+          "tag": "Injury Update"
         },
         {
-          "headline": "Rakell to Chicago? Hard Pass — He Had the Blackhawks on His No-Go List",
-          "body": "A done deal between Chicago and Pittsburgh fell apart when Rickard Rakell invoked his limited no-trade clause, with the Blackhawks specifically on his list of restricted destinations. Tough week for a franchise already waiting on Connor Bedard to get healthy from shoulder surgery.",
+          "headline": "Aaron Rodgers Couldn't Help Himself — Pittsburgh Cut Him After He Blasted Mike McCarthy Publicly",
+          "body": "The Steelers released Aaron Rodgers after he went public with criticism of head coach Mike McCarthy, ending what was already one of the more bizarre quarterback situations in recent memory. At this point, Rodgers retiring to a podcast feels inevitable.",
           "tag": "Drama"
         },
         {
-          "headline": "Rangers Pick Up Max Sasson for Basically Nothing",
-          "body": "New York acquired 24-year-old center Max Sasson from Vancouver for a 2029 fourth-round pick — a low-risk flier on a player who's barely played this season and hits restricted free agency in July. Cheap bet, low stakes, could be nothing.",
-          "tag": "Trade"
+          "headline": "Tua Tagovailoa and the Falcons Agree to Move On",
+          "body": "Atlanta released Tua Tagovailoa on November 28 after the two sides mutually agreed to part ways, closing a short and quiet chapter for the veteran quarterback in Georgia. The Falcons elevated guard Kam Dewberry and running back Jam Miller to fill out their game-day roster.",
+          "tag": "Roster Move"
         }
       ]
     },
@@ -126,19 +86,39 @@
       "sport": "NBA",
       "stories": [
         {
-          "headline": "Wembanyama and the Spurs Are on a 12-Game Tear and Nobody's Stopping Them",
-          "body": "San Antonio extended their winning streak to 12 games after beating Utah on Nov. 16, cementing Wembanyama and the Spurs as the early title conversation's loudest name. At this rate, the rest of the league is just auditioning to lose to them in June.",
-          "tag": "Standings"
+          "headline": "Jaylen Brown Is Already a Sixer and Already Hurt",
+          "body": "Boston shipped the 2024 Finals MVP to Philadelphia for Paul George and multiple draft picks, then immediately watched Brown get ruled out with a hamstring issue while Embiid sat questionable with an illness. The Sixers are really doing this to themselves.",
+          "tag": "Trade"
         },
         {
-          "headline": "Curry's Oblique, Ant's Knee, Harper's Hip — the NBA Injury Report Is Out of Control",
-          "body": "Stephen Curry (oblique tear, 2+ weeks), Anthony Edwards (knee surgery, no timeline), and Spurs rookie Dylan Harper (hip strain, up to 3 weeks) are all sidelined, and that's before you get to Mobley, McCollum, and Chicago's Caleb Wilson, who just had hand surgery. It's November and the league already looks like a MASH unit.",
+          "headline": "LaMelo Ball Heads to Minnesota, Immediately Sprains His Ankle",
+          "body": "Charlotte sent LaMelo and Josh Green to the Timberwolves for Naz Reid, a 2033 unprotected first, three pick swaps, and three second-rounders — then Ball missed Minnesota's NBA Cup game against Memphis with an ankle sprain before he even got comfortable. Great start.",
+          "tag": "Trade"
+        },
+        {
+          "headline": "Steph Curry Could Return Next Week and Golden State Is Desperate for It",
+          "body": "Curry told reporters he expects to be back within a week after missing time with an oblique injury, which is welcome news for a Warriors team posting a minus-2.4 net rating without him. Jimmy Butler and Draymond are apparently trade chips if Golden State decides to blow things up at the deadline.",
           "tag": "Injury Update"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "stories": [
+        {
+          "headline": "Toronto Goes Full Chaos Mode: McKenna No. 1, Bobrovsky Signed, Carlo Out the Door",
+          "body": "The Maple Leafs drafted Gavin McKenna first overall, locked up Sergei Bobrovsky for three years and $21 million, and shipped Brandon Carlo to St. Louis — all in the span of a few days. Quietly unassuming stuff from a franchise that never does anything dramatic.",
+          "tag": "Trade"
         },
         {
-          "headline": "Cade Cunningham Dropped 52 on Washington in Double OT Because Why Not",
-          "body": "Detroit's Cade Cunningham poured in a career-high 52 points to lift the Pistons past Washington 144–140 in double overtime. It's the kind of performance that makes you wonder when the rest of the league is going to start taking Cunningham seriously.",
-          "tag": "Big Win"
+          "headline": "Free Agency Opened and $862 Million Disappeared Immediately",
+          "body": "The NHL's first day of free agency saw 102 players signed for over $862 million, with Chicago handing Bowen Byram a $75 million deal — $12.5 million per year — to briefly make him the league's highest-paid defenseman. Briefly.",
+          "tag": "Drama"
+        },
+        {
+          "headline": "Sharks Flip Eklund to Ottawa and Walk Away With the No. 9 Pick",
+          "body": "San Jose traded William Eklund to the Senators for the ninth overall pick, giving the rebuilding Sharks two top-10 selections in the same draft while Ottawa snagged a young forward locked up through 2029. Both teams think they won, which is usually a good sign.",
+          "tag": "Trade"
         }
       ]
     },
@@ -146,19 +126,39 @@
       "sport": "MLB",
       "stories": [
         {
-          "headline": "Mets Open the Vault: Skubal Gets $450 Million and a New York Zip Code",
-          "body": "The Mets signed Tarik Skubal to a record-setting nine-year, $450 million deal, dropping the biggest pitching contract in MLB history. He joins a rotation that already includes Nolan McLean and Christian Scott, so apparently the Mets decided subtlety is overrated.",
-          "tag": "Signing"
+          "headline": "Skubal Gets Paid: Mets Drop $450 Million on Two-Time Cy Young Winner",
+          "body": "Tarik Skubal signed a nine-year, $450 million deal with the Mets — the largest contract ever handed to a pitcher. Turns out winning back-to-back Cy Youngs does wonders for your leverage.",
+          "tag": "Free Agency"
         },
         {
-          "headline": "NLCS MVP Jake Bauers Cashes In With Boston on Four-Year Deal",
-          "body": "The Red Sox signed Jake Bauers to a four-year, $58 million contract after he posted a 140 OPS+, 26 home runs, and an .874 OPS across 144 games while winning NLCS MVP honors. Turns out a great postseason run is worth roughly $14.5 million a year.",
-          "tag": "Signing"
+          "headline": "Padres Sign Five Players in One Day Because Why Not",
+          "body": "San Diego agreed to deals with Michael King, Seiya Suzuki, Bryan Abreu, Ty France, and Shane Bieber in a single chaotic day of spending. Nothing says 'CBA deadline panic' quite like a five-player shopping spree.",
+          "tag": "Free Agency"
         },
         {
-          "headline": "Dodgers Land Royce Lewis From Minnesota, Bobby Miller Heads the Other Way",
-          "body": "Los Angeles acquired the former No. 1 overall pick from the Twins in exchange for right-hander Bobby Miller and minor-league catcher Francisco Espinoza. The big asterisk: keeping Lewis healthy enough to play every day has historically been the hard part.",
-          "tag": "Trade"
+          "headline": "Arraez, Imanaga, Chisholm: The AL Gets a Makeover",
+          "body": "The Yankees locked up three-time batting champion Luis Arraez for three years and $45 million, the Rangers grabbed Shota Imanaga for $51 million, and the Blue Jays landed Jazz Chisholm Jr. on a two-year deal. The American League roster landscape looks very different than it did a week ago.",
+          "tag": "Free Agency"
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "stories": [
+        {
+          "headline": "Real Madrid Gets Mugged in Vitoria: Alavés Stuns Los Blancos 2–1",
+          "body": "Alavés knocked off Real Madrid 2–1 on November 28, handing them a painful LaLiga stumble. Meanwhile, Barcelona was busy putting five past Deportivo La Coruña the very next day, just to rub it in.",
+          "tag": "Drama"
+        },
+        {
+          "headline": "Nusa Puts on a Show: RB Leipzig Crushes Lens 3–1 With Half the Premier League Watching",
+          "body": "Antonio Nusa scored twice as RB Leipzig dismantled Lens 3–1 in the Champions League, with scouts from Arsenal, Tottenham, Manchester City, AC Milan, Inter Milan, and Juventus all reportedly in attendance. At this point it would have been faster to list the clubs that weren't watching.",
+          "tag": "Big Win"
+        },
+        {
+          "headline": "Manchester United's Fire Sale Incoming: Rashford, Zirkzee, and Fernandes All Linked With Exits",
+          "body": "Fenerbahçe are circling Marcus Rashford for January, Como and Juventus are eyeing a Joshua Zirkzee loan, and Juventus have Bruno Fernandes in their sights with his contract expiring this summer. United are separately tracking Nico Paz as a Fernandes replacement, which is either great planning or an admission of defeat.",
+          "tag": "Transfer"
         }
       ]
     },
@@ -166,19 +166,19 @@
       "sport": "Golf",
       "stories": [
         {
-          "headline": "Tiger's Back: Woods Tees It Up at Hero World Challenge for First Time in Two-Plus Years",
-          "body": "Tiger Woods has committed to the Hero World Challenge in the Bahamas, ending a competitive absence of more than two years. No word yet on whether the golf world is ready for it, but it's happening.",
-          "tag": "Big News"
+          "headline": "Penge Birdies His Way to a PGA Tour Card — Twice on the Same Hole",
+          "body": "Marco Penge birdied the 18th at Sea Island in regulation and then did it again in the playoff to win the RSM Classic and his first PGA Tour title. The victory punched his ticket into the FedExCup top 100 and locked up full status for 2027.",
+          "tag": "Big Win"
         },
         {
-          "headline": "Thorbjornsen and Højgaard Share the Lead as RSM Classic Spills Into Monday",
-          "body": "Rain washed out Saturday's third round at Sea Island, so Michael Thorbjornsen and Rasmus Højgaard head into Monday's finale tied at 13-under, with Brooks Koepka lurking five back after a triple bogey did him no favors. Jackson Koivun is three shots off the pace and very much alive.",
+          "headline": "McIlroy Ties His Own Record With an Eighth Race to Dubai Crown",
+          "body": "Rory McIlroy clinched the European Tour's season-long title for a record-tying eighth time after finishing second at the World Tour Championship, where Tyrrell Hatton took the actual trophy. McIlroy didn't need to win the week — he just needed to show up, which at this point feels about right.",
           "tag": "Results"
         },
         {
-          "headline": "Jeeno Thitikul Makes It Three Straight CME Group Tour Championships",
-          "body": "Jeeno Thitikul closed with a 65 at Tiburón to win the CME Group Tour Championship for the third consecutive year, finishing two ahead of Aki Iwai and four clear of Nelly Korda. Three in a row is the kind of thing that stops being a coincidence.",
-          "tag": "Big Win"
+          "headline": "Horschel, Finau Fall Off the PGA Tour's Full-Card Cliff",
+          "body": "Billy Horschel and Tony Finau both fell short of the FedExCup top-125 cutoff, losing full PGA Tour status heading into 2027. Meanwhile, Brooks Koepka's return quietly bumped Jason Day, Max McGreevy, and Pontus Nyholm each up one spot — a rare case of someone else's comeback being good news for you.",
+          "tag": "Standings"
         }
       ]
     }
